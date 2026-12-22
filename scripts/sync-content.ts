@@ -42,6 +42,7 @@ const SOURCES: Record<string, string> = {
   "fl-studio": path.join(REPLICATES_ROOT, "fl-studio"),
   "island-empire": path.join(REPLICATES_ROOT, "island-empire"),
   risk: path.join(REPLICATES_ROOT, "Risk"),
+  "catfish-caper": path.join(REPLICATES_ROOT, "catfish-caper"),
 };
 
 const PERSONAL_PROJECTS_ROOT = path.resolve(REPO_ROOT, "..");

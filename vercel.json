@@ -51,6 +51,11 @@
       "permanent": false
     },
     {
+      "source": "/sites/catfish-caper/docs",
+      "destination": "https://davids-wikipedia.vercel.app/wiki/Catfish_Caper_%28game%29",
+      "permanent": false
+    },
+    {
       "source": "/sites/art-wall/docs",
       "destination": "https://davids-wikipedia.vercel.app/wiki/Art_Wall",
       "permanent": false

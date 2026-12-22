@@ -23,6 +23,7 @@ export const WIKI_SLUGS: Record<string, string> = {
   "fl-studio": "FL_Studio_(replica)",
   "island-empire": "Island_Empire_(replica)",
   risk: "Risk_(replica)",
+  "catfish-caper": "Catfish_Caper_(game)",
   "art-wall": "Art_Wall",
   verilog: "Verilog",
   nocturnal: "Nocturnal_Neuro",
