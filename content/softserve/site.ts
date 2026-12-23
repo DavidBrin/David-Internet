@@ -7,7 +7,7 @@ const site: SiteManifest = {
   liveUrl: "https://softserve-david.vercel.app",
   tagline: "Describe a small program, watch it get built, and download the code in a folder.",
   description:
-    "An AI software engineer that fits in a browser tab. Write what you want in a chat box, or attach a plain-text spec, and a line of agents writes the specification, the tests and the code, runs it, repairs what fails and reviews the result. You try it on the page and download it as a folder. It makes web pages and Python command-line programs. The process rules are ordinary code; Gemini is called only to think and to write.",
+    "An AI software engineer that fits in a browser tab. Write what you want in a chat box, or attach a plain-text spec, and a line of agents writes the specification, the tests and the code, runs it, repairs what fails and reviews the result. You try it on the page, ask for changes to it, and download it as a folder. It makes web pages and Python command-line programs. The process rules are ordinary code; Gemini is called only to think and to write.",
   accentColor: "#b0194f",
   favicon: "🍦",
   techStack: [
@@ -53,6 +53,7 @@ const site: SiteManifest = {
       Makes: "Web pages (plain HTML, CSS, JavaScript) and Python command-line programs",
       Process: "Spec, plan, tests, build, repair, review, package, with code deciding what passes",
       "Build time": "59 to 125 seconds in ten live builds",
+      Changes: "Ask for a change to a finished program: a short edit spec, the same files edited, and an undo",
       Origin: "Twelve research agents, one spec, five build agents and an independent review, run by Claude",
       Hosting: "Vercel and Google Gemini, free tiers; not available from the EEA, UK or Switzerland",
     },
