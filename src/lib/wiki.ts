@@ -43,6 +43,7 @@ export const WIKI_SLUGS: Record<string, string> = {
   "autonomous-car": "Autonomous_Car",
   "delta-cloud": "Delta_Cloud",
   leaders: "Leaders_(game)",
+  softserve: "Softserve",
 };
 
 /** true when the project has an encyclopedia article. */

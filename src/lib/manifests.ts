@@ -35,6 +35,7 @@ import agentMemory from "@content/agent-memory/site";
 import autonomousCar from "@content/autonomous-car/site";
 import deltaCloud from "@content/delta-cloud/site";
 import leaders from "@content/leaders/site";
+import softserve from "@content/softserve/site";
 
 export const manifests: SiteManifest[] = [
   linear,
@@ -67,6 +68,7 @@ export const manifests: SiteManifest[] = [
   autonomousCar,
   deltaCloud,
   leaders,
+  softserve,
 ];
 
 export function getManifest(project: string): SiteManifest | undefined {

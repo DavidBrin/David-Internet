@@ -24,6 +24,7 @@ const LIVE_REPLICA_HOSTS = [
   "dollar-pixels-david.vercel.app",
   "art-wall-pi.vercel.app",
   "leaders.leaders-game.workers.dev",
+  "softserve-david.vercel.app",
 ];
 
 test.describe("I'm Feeling Lucky", () => {
@@ -40,7 +41,7 @@ test.describe("I'm Feeling Lucky", () => {
 
     await Promise.all([
       page.waitForURL(
-        /davids-wikipedia\.vercel\.app\/wiki\/.+|\/demos\/.+|linear-david\.vercel\.app|youtube-david\.vercel\.app|notion-david\.vercel\.app|david-smash\.leaders-game\.workers\.dev|fake-phone-david\.vercel\.app|bet-david-pink\.vercel\.app|fl-studio-david\.vercel\.app|island-empire-david\.vercel\.app|dollar-pixels-david\.vercel\.app|art-wall-pi\.vercel\.app|leaders\.leaders-game\.workers\.dev/,
+        /davids-wikipedia\.vercel\.app\/wiki\/.+|\/demos\/.+|linear-david\.vercel\.app|youtube-david\.vercel\.app|notion-david\.vercel\.app|david-smash\.leaders-game\.workers\.dev|fake-phone-david\.vercel\.app|bet-david-pink\.vercel\.app|fl-studio-david\.vercel\.app|island-empire-david\.vercel\.app|dollar-pixels-david\.vercel\.app|art-wall-pi\.vercel\.app|leaders\.leaders-game\.workers\.dev|softserve-david\.vercel\.app/,
       ),
       page.getByRole("button", { name: "I'm Feeling Lucky" }).click(),
     ]);
