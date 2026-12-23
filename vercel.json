@@ -154,6 +154,11 @@
       "source": "/sites/leaders/docs",
       "destination": "https://davids-wikipedia.vercel.app/wiki/Leaders_%28game%29",
       "permanent": false
+    },
+    {
+      "source": "/sites/softserve/docs",
+      "destination": "https://davids-wikipedia.vercel.app/wiki/Softserve",
+      "permanent": false
     }
   ]
 }
