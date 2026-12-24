@@ -18,7 +18,7 @@ const site: SiteManifest = {
     "MiniGrid",
     "Playwright",
     "GSAP and KaTeX (lectures)",
-    "Kokoro-82M (narration)",
+    "Qwen3-TTS (narration)",
     "ffmpeg",
   ],
   needsDatabase: false,
