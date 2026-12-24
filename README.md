@@ -22,7 +22,7 @@ pnpm build          # static export → out/ (deployable anywhere, e.g. Vercel H
 
 ## Deployment status & how to route to a newly deployed project
 
-**Seven replicas are live** (Linear, Notion, David-Smash, fake-phone, Bet, FL Studio, Dollar Pixels), plus **Art Wall**, **Leaders** and **softserve** as their own apps. YouTube still needs object storage. Demo pages live at `/demos/<slug>` on this site.
+**Eight replicas are live** (Linear, Notion, David-Smash, fake-phone, Bet, FL Studio, Dollar Pixels, YouTube), plus **Art Wall**, **Leaders**, **softserve** and **World Models Lab** as their own sites. The YouTube replica is live too, on Neon and Vercel Blob. Demo pages live at `/demos/<slug>` on this site.
 
 To wire up a deployment:
 
@@ -42,14 +42,14 @@ To wire up a deployment:
 4. Give it a wiki article slug in `src/lib/wiki.ts` (and write the article in Replicates/Wikipedia — that's where docs results route). `tests/wiki-redirects.test.ts` fails until the slug and its `vercel.json` redirect exist.
 5. `pnpm dev` and search for it. That's the whole pipeline — the index, tabs, autocomplete, and decision pages all derive from the manifest.
 
-Media tabs: **Images** come from the vendored screenshots listed in the manifest's `images` (each entry pairs a PNG with the route on the live app it depicts). **Videos** hold two entries so far, both hosted on the YouTube replica: the site's own 23-second demo and a 24-second demo of the /demos page (`src/lib/demo-video.ts`; the posters are `public/media/davids-internet-demo.jpg` and `davids-internet-demos.jpg`, the MP4s live on the replica, rendered with `/brag` into the git-ignored `brag-output*/` directories). To add more, record short clips (10–30s, 720p H.264, 2–10MB), drop them in `public/media/`, and add `videos` entries with a `poster`; host anything large on R2/Supabase and reference by URL. Don't commit files >50MB.
+Media tabs: **Images** come from the vendored screenshots listed in the manifest's `images` (each entry pairs a PNG with the route on the live app it depicts). **Videos** are all hosted on the YouTube replica: the site's own 23-second demo, a 24-second demo of the /demos page, and the fifteen World Models Lab lectures (`src/lib/lectures.ts`, thumbnails in `public/media/lectures/`). The two demos (`src/lib/demo-video.ts`; the posters are `public/media/davids-internet-demo.jpg` and `davids-internet-demos.jpg`, the MP4s live on the replica, rendered with `/brag` into the git-ignored `brag-output*/` directories). To add more, record short clips (10–30s, 720p H.264, 2–10MB), drop them in `public/media/`, and add `videos` entries with a `poster`; host anything large on R2/Supabase and reference by URL. Don't commit files >50MB.
 
-## The twelve sites of David's Internet
+## The thirteen sites of David's Internet
 
 | Site | Fake domain | Needs DB | Status |
 |---|---|---|---|
 | Linear replica | linear.davids.net | yes (Neon) | [linear-david.vercel.app](https://linear-david.vercel.app) |
-| YouTube replica | youtube.davids.net | yes (Neon + R2) | not deployed → wiki fallback |
+| YouTube replica | youtube.davids.net | yes (Neon + Vercel Blob) | [youtube-david.vercel.app](https://youtube-david.vercel.app) |
 | David-Smash | smash.davids.net | no | [david-smash.leaders-game.workers.dev](https://david-smash.leaders-game.workers.dev) |
 | fake-phone | fake-phone.davids.net | no | [fake-phone-david.vercel.app](https://fake-phone-david.vercel.app) |
 | Bet | bet.davids.net | no | [bet-david.vercel.app](https://bet-david.vercel.app) |
@@ -60,6 +60,7 @@ Media tabs: **Images** come from the vendored screenshots listed in the manifest
 | Art Wall | artwall.davids.net | yes (Neon) | [art-wall-pi.vercel.app](https://art-wall-pi.vercel.app) |
 | Leaders | leaders.davids.net | yes (Cloudflare D1) | [leaders.leaders-game.workers.dev](https://leaders.leaders-game.workers.dev) |
 | softserve | softserve.davids.net | no | [softserve-david.vercel.app](https://softserve-david.vercel.app) |
+| World Models Lab | worldmodels.davids.net | no | [world-models-lab-drab.vercel.app](https://world-models-lab-drab.vercel.app) |
 
 ## About page
 

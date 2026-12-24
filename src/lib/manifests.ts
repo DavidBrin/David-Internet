@@ -37,6 +37,7 @@ import autonomousCar from "@content/autonomous-car/site";
 import deltaCloud from "@content/delta-cloud/site";
 import leaders from "@content/leaders/site";
 import softserve from "@content/softserve/site";
+import worldModelsLab from "@content/world-models-lab/site";
 
 export const manifests: SiteManifest[] = [
   linear,
@@ -71,6 +72,7 @@ export const manifests: SiteManifest[] = [
   deltaCloud,
   leaders,
   softserve,
+  worldModelsLab,
 ];
 
 export function getManifest(project: string): SiteManifest | undefined {

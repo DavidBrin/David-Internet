@@ -45,6 +45,7 @@ export const WIKI_SLUGS: Record<string, string> = {
   "delta-cloud": "Delta_Cloud",
   leaders: "Leaders_(game)",
   softserve: "Softserve",
+  "world-models-lab": "World_Models_Lab",
 };
 
 /** true when the project has an encyclopedia article. */

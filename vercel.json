@@ -159,6 +159,11 @@
       "source": "/sites/softserve/docs",
       "destination": "https://davids-wikipedia.vercel.app/wiki/Softserve",
       "permanent": false
+    },
+    {
+      "source": "/sites/world-models-lab/docs",
+      "destination": "https://davids-wikipedia.vercel.app/wiki/World_Models_Lab",
+      "permanent": false
     }
   ]
 }

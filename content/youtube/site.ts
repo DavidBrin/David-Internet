@@ -9,6 +9,7 @@ import {
   DEMOS_VIDEO_URL,
   DEMOS_VIDEO_WATCH_PATH,
 } from "@/lib/demo-video";
+import { LECTURES, LECTURE_PLAYLIST_PATH } from "@/lib/lectures";
 
 const site: SiteManifest = {
   project: "youtube",
@@ -57,6 +58,13 @@ const site: SiteManifest = {
       snippet:
         "Full-text search over videos and channels with filters and suggestions, backed by Postgres tsvector.",
       keywords: ["search videos", "video search", "find channel"],
+    },
+    {
+      path: LECTURE_PLAYLIST_PATH,
+      title: "World Models Lab: all 15 lectures - YouTube Replica",
+      snippet:
+        "Fifteen animated lectures in order: how 2026 language models work, world models, and prediction models for robots, molecules and weather.",
+      keywords: ["lectures", "world models lab lectures", "course videos", "lecture playlist", "educational videos"],
     },
     {
       path: "/shorts",
@@ -120,6 +128,14 @@ const site: SiteManifest = {
       targetPath: DEMOS_VIDEO_WATCH_PATH,
       duration: DEMOS_VIDEO_DURATION,
     },
+    // The World Models Lab course: one lecture per lesson.
+    ...LECTURES.map((lecture) => ({
+      src: `https://youtube-david.vercel.app${lecture.watchPath}`,
+      poster: `/media/lectures/${lecture.num}.jpg`,
+      caption: `World Models Lab, lecture ${Number(lecture.num)}: ${lecture.title}`,
+      targetPath: lecture.watchPath,
+      duration: lecture.duration,
+    })),
   ],
   keywords: [
     "youtube clone",
